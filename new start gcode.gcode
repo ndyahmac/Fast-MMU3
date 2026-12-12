@@ -9,7 +9,7 @@ M115 U6.5.7+12836
 ; setup MMU
 M708 A0x0b X0           ; extra load distance
 M708 A0x0d X225         ; unload feeedrate
-{local LOAD_FEED = 225} ; load feed rate
+{local LOAD_FEED = 225} ; load feedrate
 M708 A0x14 X75          ; slow feedrate
 M708 A0x1e X20          ; Pulley current to ~200mA
 M708 A0x12 X90          ; selector feedrate mm/s
