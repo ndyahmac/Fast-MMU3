@@ -7,14 +7,14 @@ M862.6 P "MMU3" ; FW feature check
 M115 U6.5.7+12836
 
 ; setup MMU
-M708 A0x0b X5   ; extra load distance
-M708 A0x0d X140 ; unload feeedrate
-M708 A0x11 X140 ; load feedrate
-M708 A0x14 X50  ; slow feedrate
-M708 A0x1e X12  ; Pulley current to ~200mA
-M708 A0x12 X90  ; selector feedrate mm/s
-M708 A0x13 X400 ; idler feedrate deg/s
-M708 A0x0f X400 ; selector acceleration mm/s2
+M708 A0x0b X0           ; extra load distance
+M708 A0x0d X225         ; unload feeedrate
+{local LOAD_FEED = 225} ; load feed rate
+M708 A0x14 X75          ; slow feedrate
+M708 A0x1e X20          ; Pulley current to ~200mA
+M708 A0x12 X90          ; selector feedrate mm/s
+M708 A0x13 X600         ; idler feedrate deg/s
+M708 A0x0f X400         ; selector acceleration mm/s2
 
 M555 X{(min(print_bed_max[0], first_layer_print_min[0] + 32) - 32)} Y{(max(0, first_layer_print_min[1]) - 4)} W{((min(print_bed_max[0], max(first_layer_print_min[0] + 32, first_layer_print_max[0])))) - ((min(print_bed_max[0], first_layer_print_min[0] + 32) - 32))} H{((first_layer_print_max[1])) - ((max(0, first_layer_print_min[1]) - 4))}
 
