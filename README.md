@@ -1,2 +1,9 @@
 # Fast-MMU3
-This is the start gcode for my fast mmu3 print profile, it basically takes care of allowing the printer to run the mmu up to 200mm/s.
+This is the start gcode for my fast mmu3 print profile, for the mk4s, but probably easily adaptable, it basically takes care of allowing the printer to run the mmu up to 225mm/s.
+
+the basic changes are as follows:
+-adds a routine during heating that makes the printer load and unload each filament at a slower pace. (gives the mmu have an easier time at speed)
+-moves some of the routine around to make it work better.
+-massively speeds up the mmu, going from 140mm/s to 225mm/s of load / unload feedrate when printing.
+
+on single colour prints, this profile has no change other than unloading really quick at the end, but for multi colour or material prints, this profile pushes the mmu to change filaments quicker, spending less time swapping the filament.
