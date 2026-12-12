@@ -7,3 +7,5 @@ the basic changes are as follows:
 -massively speeds up the mmu, going from 140mm/s to 225mm/s of load / unload feedrate when printing.
 
 on single colour prints, this profile has no change other than unloading really quick at the end, but for multi colour or material prints, this profile pushes the mmu to change filaments quicker, spending less time swapping the filament.
+
+in order to install this code, simple copy the code in "new start gcode.gcode" and past it into the start gcode box on a mk4s hf 0.4 profile, don't stitch it on, overwrite all of it.
