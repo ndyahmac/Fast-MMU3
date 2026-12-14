@@ -74,10 +74,15 @@ T{i}
 
 {if used > 0}
 
+M140 S[first_layer_bed_temperature] ; reset bed temp
+
 M702 Z0 ; only runs if 2 or more tools are used
 M400
 
+M140 S[first_layer_bed_temperature] ; reset bed temp
+
 {endif}
+
 
 
 
